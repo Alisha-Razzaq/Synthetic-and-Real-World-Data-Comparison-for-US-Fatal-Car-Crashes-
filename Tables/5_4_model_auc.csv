@@ -1,0 +1,5 @@
+,ROC-AUC,Gap vs TRTR
+"TRTR (train Real, test Real)",0.8170533096928458,0.0
+"TSTR (train Synthetic, test Real)",0.7705243252446845,-0.04652898444816134
+"TSTS (train Synthetic, test Synthetic)",0.7213599408218093,-0.09569336887103652
+Baseline (random guess),0.5,-0.31705330969284584

@@ -1,0 +1,15 @@
+,Categories,Most common,Most common %,Second most common,Second %
+State,51,Texas,9.92851410397408,California,9.853461344113189
+Day of week,7,Saturday,17.605445412121394,Sunday,15.785601759652826
+Land use,5,Urban,51.51740332312814,Rural,48.03748179413251
+Functional system,10,Principal Arterial – Other,29.481615789317246,Minor Arterial,19.89864161935618
+Light condition,9,Daylight,47.39024462741135,Dark – Not Lighted,27.760603988942723
+Atmospheric conditions,13,Clear,71.5230508575335,Cloudy,15.715750676217935
+First harmful event,51,Motor Vehicle in Transport,37.2202241179443,Pedestrian,16.518295039086883
+Manner of collision,11,Not a collision with vehicle in…,62.66088042088993,Angle,17.17742175192462
+Relation to trafficway,12,On Roadway,59.77915168088458,On Roadside,31.09710786790714
+Type of intersection,9,Not an Intersection,75.45254584906222,Four-Way Intersection,15.049192997057336
+School bus related,2,No,99.67229438516185,Yes,0.3277056148381535
+Crash season,4,Autumn,27.29319620723479,Summer,26.657848586630205
+Time of day period,5,Evening,31.317807567696104,Afternoon,28.546800225901375
+Fatality category,2,One fatality,93.01414855987873,Multiple fatalities,6.985851440121274

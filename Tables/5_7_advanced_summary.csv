@@ -1,0 +1,7 @@
+Task,Real,Synthetic,Conclusion
+1. Correlation (Pearson + Spearman),Vehicles × occupants ρ = 0.72; counts non-normal → Spearman primary,ρ = 0.73; 1 of 8 pairs practically different,"The main associations are preserved; a few links between count columns are weaker. Significance is guaranteed by n, so the effect sizes carry the message."
+2. PCA / UMAP / t-SNE,PC1–PC2 explain 27.8% of variance,PC1–PC2 explain 26.1%; |cos| PC1 = 0.99; mixing 0.51–0.53,"Same structure: main components point the same way, and real and synthetic points are well mixed."
+3. K-Means clustering,Best k = 3 (silhouette 0.140),Best k = 2 (silhouette 0.124); ARI = 0.38,Cluster structure is only partly kept.
+4. Feature importance (drunk driver),"TRTR AUC = 0.817; top: First harmful event, Hour of day",TSTR AUC = 0.771; rank ρ = 0.70; top-5 overlap 3/5,"A synthetic-trained model loses 0.047 AUC on real crashes: good enough for prototyping, not for the final model."
+5. Isolation Forest,1% flagged by design (Model A),1.07% flagged by the real-trained model; real flagged at 1.34% by the synthetic-trained model,"Synthetic rows are flagged 1.07× as often as real ones, so very few unusual combinations are generated. Its anomalies are milder (flagged synthetic crashes average 5.1 occupants vs 6.5 for real ones)."
+6. Discriminator (bonus),–,"AUC = 0.898 (all) / 0.882 (without state, weekday)","Rows can still be told apart, but no longer through impossible combinations (0.11% of synthetic rows break the event/manner rule, Real: 0.12%). The top give-away is the first harmful event mix."

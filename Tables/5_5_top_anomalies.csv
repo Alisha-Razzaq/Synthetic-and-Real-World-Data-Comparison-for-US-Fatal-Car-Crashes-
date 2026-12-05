@@ -1,0 +1,11 @@
+,state_name,hour_of_crash,day_of_week,Vehicles in transport,Persons in vehicles,Persons not in vehicles,Fatalities,Drunk drivers,land_use_name,light_condition_name,score,Data_Source
+0,Pennsylvania,13,Wednesday,18,32,4,1,0,Rural,Daylight,-0.7395099794535549,Real
+1,Texas,2,Sunday,5,5,13,5,0,Urban,Dark – Lighted,-0.7388512091744187,Real
+2,Wyoming,7,Monday,18,25,3,2,0,Rural,Daylight,-0.7298864241014872,Real
+3,Louisiana,7,Sunday,5,41,3,3,0,Rural,Daylight,-0.7111894595940506,Real
+4,Pennsylvania,9,Saturday,64,120,0,3,0,Rural,Daylight,-0.7061682478861698,Real
+5,Texas,14,Saturday,9,50,0,1,1,Urban,Daylight,-0.6893122151846972,Synthetic
+6,Virginia,13,Saturday,3,4,0,1,1,Urban,Daylight,-0.6875327311760301,Synthetic
+7,California,12,Monday,2,9,0,4,1,Urban,Daylight,-0.6748110784195629,Synthetic
+8,Louisiana,20,Tuesday,7,12,0,2,1,Urban,Dark – Not Lighted,-0.6735492367138319,Synthetic
+9,Texas,9,Tuesday,7,12,1,1,0,Urban,Daylight,-0.6689220336325387,Synthetic

@@ -1,0 +1,27 @@
+#,Column,Short label,Stored type (Real),Stored type (Synthetic),Variable role,Unique (Real),Unique (Synthetic),Missing (Real),Missing (Synthetic),Most common values (Real),Description
+1,state_name,State,text (string),text (string),Categorical (nominal),51,51,0,0,"California, Texas, Florida",US state where the crash happened.
+2,year_of_crash,Year,int64,int64,Numerical (calendar / date part),2,2,0,0,"2016, 2015",Calendar year of the crash (2015 or 2016).
+3,month_of_crash,Month,int64,int64,Numerical (calendar / date part),12,12,0,0,"10, 8, 9",Calendar month of the crash (1 to 12).
+4,day_of_crash,Day of month,int64,int64,Numerical (calendar / date part),31,31,0,0,"3, 4, 6",Day of the month (1 to 31).
+5,day_of_week,Day of week,text (string),text (string),Categorical (nominal),7,7,0,0,"Saturday, Sunday, Friday",Weekday name of the crash date.
+6,hour_of_crash,Hour of crash,text (string),text (string),"Categorical (time code, stored as text)",25,25,0,0,"18, 20, 17","Hour of the crash (0 to 23), or 'Unknown' where FARS code 99 was recorded."
+7,minute_of_crash,Minute of crash,text (string),text (string),"Categorical (time code, stored as text)",61,61,0,0,"0, 30, 50","Minute of the crash (0 to 59), or 'Unknown' where FARS code 99 was recorded."
+8,number_of_motor_vehicles_in_transport_mvit,Vehicles in transport,int64,int64,Numerical (discrete count),20,14,0,0,"1, 2, 3",Motor vehicles in transport involved in the crash.
+9,number_of_parked_working_vehicles,Parked/working vehicles,int64,int64,Numerical (discrete count),11,11,0,0,"0, 1, 2",Parked or working vehicles involved.
+10,number_of_persons_not_in_motor_vehicles_in_transport_mvit,Persons not in vehicles,int64,int64,Numerical (discrete count),13,12,0,0,"0, 1, 2",People not in a moving vehicle (mostly pedestrians and cyclists).
+11,number_of_persons_in_motor_vehicles_in_transport_mvit,Persons in vehicles,int64,int64,Numerical (discrete count),47,40,0,0,"1, 2, 3",Occupants of the vehicles in transport.
+12,land_use_name,Land use,text (string),text (string),Categorical (nominal),5,5,0,0,"Urban, Rural, Trafficway Not in State Inventory",Rural or urban location.
+13,functional_system_name,Functional system,text (string),text (string),Categorical (nominal),10,10,0,0,"Principal Arterial – Other, Minor Arterial, Local","Road class (Interstate, arterial, collector, local)."
+14,light_condition_name,Light condition,text (string),text (string),Categorical (nominal),9,9,0,0,"Daylight, Dark – Not Lighted, Dark – Lighted",Lighting at the crash site.
+15,atmospheric_conditions_name,Atmospheric conditions,text (string),text (string),Categorical (nominal),13,13,0,0,"Clear, Cloudy, Rain",Weather at the time of the crash.
+16,first_harmful_event_name,First harmful event,text (string),text (string),Categorical (nominal),51,51,0,0,"Motor Vehicle in Transport, Pedestrian, Rollover/Overturn",First event that caused injury or damage.
+17,manner_of_collision_name,Manner of collision,text (string),text (string),Categorical (nominal),11,10,0,0,Not Collision with Motor Vehicle in Transport (Not Necessarily in Tran,"How the vehicles collided, or 'not a collision' for single-vehicle events."
+18,relation_to_trafficway_name,Relation to trafficway,text (string),text (string),Categorical (nominal),12,12,0,0,"On Roadway, On Roadside, On Median",Where the crash happened relative to the road.
+19,type_of_intersection,Type of intersection,text (string),text (string),Categorical (nominal),9,9,0,0,"Not an Intersection, Four-Way Intersection, T-Intersection","Intersection type, or 'Not an Intersection'."
+20,school_bus_related,School bus related,text (string),text (string),Categorical (nominal),2,2,0,0,"No, Yes",Whether a school bus was involved (Yes/No).
+21,number_of_fatalities,Fatalities,int64,int64,Numerical (discrete count),10,6,0,0,"1, 2, 3",Number of people killed in the crash (at least 1 in FARS).
+22,number_of_drunk_drivers,Drunk drivers,int64,int64,Numerical (discrete count),4,3,0,0,"0, 1, 2",Number of drivers with alcohol involvement.
+23,crash_season,Crash season,text (string),text (string),Categorical (derived feature),4,4,0,0,"Autumn, Summer, Spring","Derived from month: Winter, Spring, Summer, Autumn."
+24,time_of_day_period,Time of day period,text (string),text (string),Categorical (derived feature),5,5,0,0,"Evening, Afternoon, Night","Derived from hour: Morning, Afternoon, Evening, Night, Unknown."
+25,fatality_category,Fatality category,text (string),text (string),Categorical (derived feature),2,2,0,0,"One fatality, Multiple fatalities",Derived from fatalities: One fatality or Multiple fatalities.
+26,Data_Source,Data source,text (string),text (string),Categorical (scenario label),1,1,0,0,Real / Synthetic,Added in this notebook: 'Real' or 'Synthetic'.

@@ -1,0 +1,5 @@
+,Same-source neighbour share (Real),Same-source neighbour share (Synthetic),Overall (0.50 = perfectly mixed)
+Full 15-D feature space,0.56128,0.49821333333333334,0.5297466666666667
+PCA (fitted on Real),0.51832,0.51152,0.51492
+UMAP,0.5301866666666667,0.51,0.5200933333333333
+t-SNE,0.5461066666666666,0.5173866666666667,0.5317466666666666

@@ -1,0 +1,9 @@
+Aspect,Real vs Synthetic,Combined dataset effect
+Mean and median,MATCH. All 6 count means within 4.7% of Real (max |Cohen's d| 0.028); medians identical.,No practical change: the Combined mean is the average of two near-equal means; medians unchanged.
+Variance / standard deviation,"PARTIAL. Std more than 5% off for: vehicles in transport (-11%), fatalities (-9%); others within ±5%.","Variance falls slightly for the same columns: vehicles in transport -10%, fatalities -9%."
+Distribution shape,MATCH. KS D ≤ 0.018 for all counts (largest: vehicles in transport); far tails shorter (max vehicles 31 vs 64).,Body unchanged; tail slightly thinner (vehicles skewness 14.3 → 9.8).
+Categorical proportions,"MATCH. 15 of 15 columns have Cramér's V < 0.05 (largest: first harmful event, V = 0.027); state and weekday now match.",Shares unchanged in practice; the small first-harmful-event shift is halved.
+Correlation / association,PARTIAL. Vehicles × occupants r 0.67 → 0.64; 6/8 numeric and 6/8 categorical pairs preserved; median categorical association kept = 96%.,"Preserved links unchanged; weaker links (occupants × fatalities, road class × land use, season × weather) diluted about halfway."
+Outliers,"PARTIAL. IQR outlier shares similar (vehicles 1.7% vs 1.7%, occupants 2.7% vs 2.9%); maxima lower (vehicles 64 → 31, occupants 120 → 93, fatalities 13 → 6).",No new extremes (all synthetic values inside the real range); outlier share almost unchanged.
+Trends,"MATCH. Seasonality (peak Oct, trough Feb in both), yearly growth (+6.8% vs +5.5%) and weekly cycle (lag-7 ACF 0.66 vs 0.71) kept.",Unchanged (Saturday ÷ Tuesday 1.45 → 1.46).
+Analytical patterns,PARTIAL. Urban pedestrian gap kept (21 vs 22 pp); night-time drunk peak weaker (rural ratio 5.2 → 3.6); road × light pedestrian contrast flatter.,Every pattern visible; the weaker ones are slightly understated.

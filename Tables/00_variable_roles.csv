@@ -1,0 +1,7 @@
+Variable role,Columns,Columns in this group
+Categorical (nominal),11,"State, Day of week, Land use, Functional system, Light condition, Atmospheric conditions, First harmful event, Manner of collision, Relation to trafficway, Type of intersection, School bus related"
+Numerical (discrete count),6,"Vehicles in transport, Parked/working vehicles, Persons not in vehicles, Persons in vehicles, Fatalities, Drunk drivers"
+Numerical (calendar / date part),3,"Year, Month, Day of month"
+Categorical (derived feature),3,"Crash season, Time of day period, Fatality category"
+"Categorical (time code, stored as text)",2,"Hour of crash, Minute of crash"
+Categorical (scenario label),1,Data source

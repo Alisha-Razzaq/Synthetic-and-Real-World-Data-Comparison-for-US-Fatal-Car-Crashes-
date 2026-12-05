@@ -1,0 +1,11 @@
+Trend measure,Real,Synthetic,Combined
+2016 vs 2015 change in crashes %,6.792,5.522,6.155
+Peak month,Oct,Oct,Oct
+Trough month,Feb,Feb,Feb
+Seasonal amplitude (peak ÷ trough month),1.442,1.473,1.457
+Weekend share of crashes % (uniform 28.6),33.393,33.389,33.391
+Saturday ÷ Tuesday ratio,1.451,1.468,1.46
+Peak hour (all days),18.0,20.0,18.0
+Share of crashes 0–5h (weekend) %,28.702,28.636,28.669
+Daily series autocorrelation at lag 7 (weekly cycle),0.661,0.714,0.802
+Daily series coefficient of variation,0.204,0.225,0.194

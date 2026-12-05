@@ -1,0 +1,5 @@
+Logical rule broken,Real %,Synthetic %,Combined %,Synthetic ÷ Real
+"Event = vehicle in transport, but manner = not a collision",0.0,0.0,0.0,
+"Event ≠ vehicle in transport, but manner = vehicle collision",0.12335404095948636,0.11443688137205363,0.11889546116577,0.9277108433734941
+"Single-vehicle crash, but event = vehicle in transport",0.0,0.0,0.0,
+Zero occupants in vehicles in transport,0.107005915049193,0.0178343191748655,0.06242011711202925,0.16666666666666666

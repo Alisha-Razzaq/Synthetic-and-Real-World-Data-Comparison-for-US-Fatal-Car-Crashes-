@@ -1,0 +1,10 @@
+Operation,Change,Rows affected or checked,Reason
+Schema check and alignment,Confirmed the same 70 column names and aligned the 2016 order to 2015,0,Required for a valid row append.
+Append annual tables,Appended all 2015 and 2016 crash rows in memory,67286,Both files have compatible schemas and one row per fatal crash.
+Exact duplicates,"Checked full source rows; no exact duplicates were found, so no rows were removed",0,Repeated case numbers across years are not duplicate crashes.
+Attribute selection,"Kept 22 source attributes and excluded identifiers, detailed roadway text, and latitude/longitude",0,The selected fields support the project questions without modeling case identifiers or precise locations.
+Coordinate review,Excluded latitude and longitude from the cleaned modeling table after identifying sentinel coordinates,271,The source includes out-of-range coordinate codes; exact crash locations are not needed for the selected questions.
+Unknown time codes,Changed hour/minute code 99 to the Unknown category,1006,The source code 99 is not a real hour or minute.
+Data types and labels,Converted time and categorical fields to text; kept counts and calendar fields numeric,67286,Makes categories distinct from numerical measurements.
+Feature engineering,"Added crash_season, time_of_day_period, and fatality_category",67286,Adds interpretable time and crash-severity groupings.
+IQR outliers,Flagged selected numeric values using 1.5 x IQR and retained them,23512,Extreme but valid crash records are important to the domain.

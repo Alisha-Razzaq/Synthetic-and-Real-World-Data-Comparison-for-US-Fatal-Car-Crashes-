@@ -1,0 +1,4 @@
+,Rows,Columns (incl. Data_Source),Data_Source values,Missing cells,Exact duplicate rows,Unknown hour (%),Date range
+Real,67286,26,"Real: 67,286",0,1,0.74,2015-01-01 to 2016-12-31
+Synthetic,67286,26,"Synthetic: 67,286",0,0,0.78,2015-01-01 to 2016-12-31
+Combined,134572,26,"Real: 67,286, Synthetic: 67,286",0,1,0.76,2015-01-01 to 2016-12-31
